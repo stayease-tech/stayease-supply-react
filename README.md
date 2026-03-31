@@ -25,6 +25,12 @@ A React-based supply dashboard for StayEase to manage owners, properties, and ro
   - Delete rooms
   - Link rooms to properties
 
+- **Raise Expense**
+  - Raise expenses on behalf of others
+  - Add expense details
+  - Upload receipts
+  - Submit for approval
+
 ## 🛠️ Technology Stack
 
 - **Frontend:** React.js
